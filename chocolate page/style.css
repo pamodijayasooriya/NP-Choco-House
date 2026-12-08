@@ -1,0 +1,548 @@
+
+/* ================================
+   NP CHOCOO HOUSE - CHOCOLATES PAGE
+================================ */
+
+/* PAGE BANNER */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+    padding: 16px 6%;
+
+    background: rgba(39, 17, 15, 0.98);
+
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+     font-family: Arial, sans-serif;
+
+    text-decoration: none;
+    color: white;
+
+    flex-shrink: 0;
+}
+
+.brand-mark {
+    display: grid;
+    place-items: center;
+
+    width: 49px;
+    height: 49px;
+
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+
+    color: var(--gold);
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 700;
+}
+
+.brand strong {
+    display: block;
+
+    font-family: Georgia, serif;
+    font-size: 17px;
+    letter-spacing: 1.5px;
+    line-height: 1.4;
+}
+
+.brand small {
+    display: block;
+
+    color: #e6c7b8;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+.logo {display: flex; align-items: center; gap: 15px;}
+
+
+.logo-image {width: 55px;}
+
+
+
+/* ================= NAVIGATION ================= */
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    font-family: Georgia, serif;
+    color: #fff8ef;
+
+    text-decoration: none;
+    font-size: 14px;
+
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+
+/* ================= DROPDOWN ================= */
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-btn {
+    display: inline-block;
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    min-width: 230px;
+
+    background: white;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+
+    border-radius: 6px;
+    overflow: hidden;
+    z-index: 1000;
+}
+
+.dropdown-content a {
+    display: block;
+
+    padding: 12px 16px;
+
+    color: #49291f;
+    font-size: 14px;
+
+    white-space: nowrap;
+}
+
+.dropdown-content a:hover {
+    background: #f3e4d8;
+    color: #a56535;
+}
+
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+    display: block;
+}
+
+
+/* ================= CART HEADER LINK ================= */
+
+.cart-link {
+    display: inline-block;
+
+    background: var(--brown);
+    color: white;
+
+    padding: 9px 14px;
+    border-radius: 5px;
+
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.cart-link:hover {
+    background: var(--gold);
+    color: var(--deep);
+}
+
+
+
+.chocolate-banner {
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 7%;
+
+    background:
+        linear-gradient(rgba(35, 15, 10, 0.65),
+                        rgba(35, 15, 10, 0.65)),
+        url("https://images.unsplash.com/photo-1548907040-4d42f6a7d9a6?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+    background-image: url("https://www.foodandwine.com/thmb/WnhI_0LdAHc98gCmh-zG7OJ4nrU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/The-Best-Chocolate-For-Baking-FT-MAG0223-fc4eff9150b34b339a3252643c29c2f1.jpg");
+    /* background-image: url(https://media.istockphoto.com/id/1276645382/photo/chocolate-assortment-background-top-view-of-different-kinds-of-chocolate.jpg?s=612x612&w=0&k=20&c=VSi2enumIt0aHCKTu4_yzvAFIm7DFGdNXZii0mj9iYs=); */
+}
+
+.banner-content {
+    max-width: 750px;
+    color: white;
+}
+
+.banner-content h2 {
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.banner-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.explore-btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #8b4b35;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background: #a9664d;
+}
+
+
+/* MAIN PAGE */
+
+.chocolates-page {
+    background: #fffaf7;
+    padding: 45px 7%;
+}
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.page-heading h2 {
+    color: #54291e;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.page-heading p {
+    color: #777;
+    font-size: 16px;
+}
+
+
+/* CATEGORY FILTER BUTTONS */
+
+.category-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 30px 0 45px;
+}
+
+.filter-btn {
+    padding: 11px 19px;
+    border: 1px solid #6b3527;
+    border-radius: 25px;
+    background: white;
+    color: #6b3527;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #6b3527;
+    color: white;
+}
+
+
+/* CHOCOLATE CATEGORY */
+
+.chocolate-category {
+    margin-bottom: 55px;
+    scroll-margin-top: 25px;
+}
+
+.category-title {
+    margin-bottom: 25px;
+}
+
+.category-title h2 {
+    color: #54291e;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.category-title p {
+    color: #777;
+    font-size: 15px;
+}
+
+
+/* PRODUCT GRID */
+
+.chocolate-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* PRODUCT CARD */
+
+.chocolate-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.09);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.chocolate-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+}
+
+
+/* PRODUCT IMAGE */
+
+.chocolate-card img {
+    width: 100%;
+    height: 210px;
+    display: block;
+    object-fit: cover;
+}
+
+
+/* PRODUCT DETAILS */
+
+.product-info {
+    padding: 18px;
+}
+
+.product-info h3 {
+    color: #54291e;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.product-info p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 45px;
+}
+
+.price {
+    display: block;
+    color: #7b3f24;
+    font-size: 19px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+
+/* ADD TO CART BUTTON */
+
+.add-cart-btn {
+    width: 100%;
+    padding: 12px;
+    background: #6b3527;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.add-cart-btn:hover {
+    background: #8d5038;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+    .chocolate-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .chocolates-page {
+        padding: 40px 5%;
+    }
+}
+
+
+@media (max-width: 800px) {
+    .chocolate-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .banner-content h2 {
+        font-size: 34px;
+    }
+
+    .category-title h2 {
+        font-size: 22px;
+    }
+}
+
+
+@media (max-width: 500px) {
+    .chocolate-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .chocolate-banner {
+        min-height: 300px;
+        padding: 35px 5%;
+    }
+
+    .banner-content h2 {
+        font-size: 28px;
+    }
+
+    .banner-content p {
+        font-size: 15px;
+    }
+
+    .page-heading h2 {
+        font-size: 25px;
+    }
+
+    .category-filters {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 9px 13px;
+        font-size: 13px;
+    }
+
+    .chocolate-card img {
+        height: 230px;
+    }
+}
+
+.footer {
+    display: block;
+
+    background: #27110f;
+    color: #fff8ef;
+
+    padding: 50px 8% 0;
+
+    font-size: 15px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 70px;
+    align-items: start;
+
+    padding-bottom: 40px;
+}
+
+.footer-about h2 {
+    color: #e8b878;
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 30px;
+
+    margin-bottom: 18px;
+}
+
+.footer-about p {
+    max-width: 450px;
+
+    color: #e6d5cd;
+    font-size: 14px;
+    line-height: 1.9;
+
+    text-align: left;
+}
+
+.footer-contact h3 {
+    color: #e8b878;
+
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    margin-bottom: 12px;
+}
+
+.footer-contact h2 {
+    color: #ffffff;
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 30px;
+
+    margin-bottom: 16px;
+}
+
+.footer-contact p {
+    color: #e6d5cd;
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin-bottom: 10px;
+
+    text-align: left;
+}
+
+.footer-contact strong {
+    color: #e8b878;
+}
+
+.footer-bottom {
+    border-top: 1px solid #65443c;
+
+    padding: 20px 0;
+
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #cdb9ae;
+
+    font-size: 13px;
+    line-height: 1.6;
+
+    text-align: center;
+    margin: 0;
+}

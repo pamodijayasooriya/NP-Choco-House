@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | NP Chocoo House</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+    <a href="#home" class="brand">
+        <div class="logo">
+            <img src="images/logo.jpeg"  class="logo-image">
+        </div>
+        <span>
+            <strong>NP CHOCO HOUSE</strong>
+            <small>Made for Chocolate Lovers</small>
+        </span>
+    </a>
+<!-- ================= NAVIGATION ================= -->
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#about">Our chocolate</a>
+
+    <div class="dropdown">
+        <a href="#chocolates" class="dropdown-btn">
+            Categories ▾
+        </a>
+
+        <div class="dropdown-content">
+            <a href="#srilanka">Sri Lankan & Popular Chocolates</a>
+            <a href="#japan">Japanese Chocolates</a>
+            <a href="#switzerland">Swiss Chocolates</a>
+            <a href="#thailand">Thai Chocolates</a>
+        </div>
+    </div>
+
+    <a href="#contact">Contact</a>
+
+    <a href="#cart" class="cart-link">
+        🛒 Cart (<span id="cart-count">0</span>)
+    </a>
+</nav>
+
+</header>
+
+
+    <!-- CART PAGE -->
+    <main class="cart-page">
+
+        <section class="cart-heading">
+            <h2>🛒 Your Shopping Cart</h2>
+            <p>Review your favourite chocolates before placing your order.</p>
+        </section>
+
+        <section class="cart-container">
+
+            <!-- CART ITEMS -->
+            <div class="cart-items-section">
+
+                <h3>Cart Items</h3>
+
+                <div id="cart-items">
+                    <!-- Cart items are displayed here -->
+                </div>
+
+                <div id="empty-cart" class="empty-cart">
+                    <div class="empty-cart-icon">🍫</div>
+
+                    <h3>Your cart is empty!</h3>
+
+                    <p>You haven't added any chocolates to your cart yet.</p>
+
+                    <a href="index.html#chocolates" class="shop-button">
+                        Explore Chocolates
+                    </a>
+                </div>
+
+                <a href="index.html#chocolates" class="continue-shopping">
+                    ← Continue Shopping
+                </a>
+
+            </div>
+
+
+            <!-- ORDER SUMMARY -->
+            <div class="cart-summary">
+
+                <h3>Order Summary</h3>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">Rs. 0.00</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Delivery Fee</span>
+                    <span id="delivery-fee">Rs. 0.00</span>
+                </div>
+
+                <hr>
+
+                <div class="summary-row total-row">
+                    <strong>Total</strong>
+                    <strong id="total">Rs. 0.00</strong>
+                </div>
+
+                <button id="checkout-btn" class="checkout-button">
+                    Proceed to Checkout
+                </button>
+
+                <p class="delivery-note">
+                    Delicious chocolates, delivered with care!
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CHECKOUT FORM -->
+        <section id="checkout-section" class="checkout-section">
+
+            <h2>Complete Your Order</h2>
+
+            <p>Please enter your details to place your order.</p>
+
+            <form id="checkout-form">
+
+                <div class="form-group">
+                    <label for="customer-name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="customer-name"
+                        name="customer-name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="customer-email"
+                        name="customer-email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-phone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="customer-phone"
+                        name="customer-phone"
+                        placeholder="Enter your phone number"
+                        pattern="[0-9+\-\s]{9,15}"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-address">Delivery Address</label>
+
+                    <textarea
+                        id="customer-address"
+                        name="customer-address"
+                        rows="4"
+                        placeholder="Enter your complete delivery address"
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="payment-method">Payment Method</label>
+
+                    <select id="payment-method" name="payment-method" required>
+                        <option value="">Select a payment method</option>
+                        <option value="Cash on Delivery">Cash on Delivery</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="place-order-button">
+                    Place Order
+                </button>
+
+            </form>
+
+            <div id="order-message" class="order-message"></div>
+
+        </section>
+
+    </main>
+
+
+   <!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+
+            <h2>NP Chocoo House </h2>
+
+            <p>
+                Discover delicious chocolates from around the world.
+                Make every moment sweeter with our special chocolates
+                and personalised gift boxes. Find your favourite treats
+                and share happiness with every bite.
+            </p>
+
+        </div>
+
+
+        <div class="footer-contact">
+
+            <h3>We Would Love to Hear From You</h3>
+
+            <h2>Let's Make Life Sweeter.</h2>
+
+            <p>
+                Have questions about our chocolates or gift boxes?
+                Contact NP Chocoo House.
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                npchocolate@gmail.com
+            </p>
+
+            <p>
+                <strong>Phone:</strong>
+                +94 77 254 2140
+            </p>
+
+            <p>
+                <strong>Location:</strong>
+                Henegama,Sri Lanka.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            &copy; <span id="current-year"></span>
+            NP Chocoo House. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+    <!-- CART JAVASCRIPT -->
+    <script>
+        let cart = JSON.parse(localStorage.getItem("npChocolateCart")) || [];
+
+        const cartItemsContainer = document.getElementById("cart-items");
+        const emptyCart = document.getElementById("empty-cart");
+
+        function formatPrice(price) {
+            return "Rs. " + Number(price).toLocaleString("en-LK", {
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2
+            });
+        }
+
+        function saveCart() {
+            localStorage.setItem("npChocolateCart", JSON.stringify(cart));
+        }
+
+        function updateCartCount() {
+            const count = cart.reduce((sum, item) => {
+                return sum + item.quantity;
+            }, 0);
+
+            document.getElementById("cart-count").textContent = count;
+        }
+
+        function renderCart() {
+            cartItemsContainer.innerHTML = "";
+
+            if (cart.length === 0) {
+                emptyCart.style.display = "block";
+                cartItemsContainer.style.display = "none";
+            } else {
+                emptyCart.style.display = "none";
+                cartItemsContainer.style.display = "block";
+
+                cart.forEach((item, index) => {
+                    const itemTotal = Number(item.price) * item.quantity;
+
+                    const cartItem = document.createElement("div");
+                    cartItem.className = "cart-item";
+
+                    const itemInfo = document.createElement("div");
+                    itemInfo.className = "cart-item-info";
+
+                    const itemName = document.createElement("h4");
+                    itemName.textContent = item.name;
+
+                    const itemPrice = document.createElement("p");
+                    itemPrice.textContent = formatPrice(item.price) + " each";
+
+                    const itemTotalElement = document.createElement("p");
+                    itemTotalElement.className = "cart-item-total";
+                    itemTotalElement.textContent = formatPrice(itemTotal);
+
+                    itemInfo.append(itemName, itemPrice, itemTotalElement);
+
+                    const quantityControls = document.createElement("div");
+                    quantityControls.className = "quantity-controls";
+
+                    const decreaseButton = document.createElement("button");
+                    decreaseButton.type = "button";
+                    decreaseButton.textContent = "−";
+                    decreaseButton.setAttribute("aria-label", "Decrease quantity");
+
+                    decreaseButton.addEventListener("click", () => {
+                        changeQuantity(index, -1);
+                    });
+
+                    const quantity = document.createElement("span");
+                    quantity.textContent = item.quantity;
+
+                    const increaseButton = document.createElement("button");
+                    increaseButton.type = "button";
+                    increaseButton.textContent = "+";
+                    increaseButton.setAttribute("aria-label", "Increase quantity");
+
+                    increaseButton.addEventListener("click", () => {
+                        changeQuantity(index, 1);
+                    });
+
+                    quantityControls.append(
+                        decreaseButton,
+                        quantity,
+                        increaseButton
+                    );
+
+                    const removeButton = document.createElement("button");
+                    removeButton.type = "button";
+                    removeButton.className = "remove-item";
+                    removeButton.textContent = "Remove";
+
+                    removeButton.addEventListener("click", () => {
+                        removeItem(index);
+                    });
+
+                    cartItem.append(
+                        itemInfo,
+                        quantityControls,
+                        removeButton
+                    );
+
+                    cartItemsContainer.appendChild(cartItem);
+                });
+            }
+
+            updateSummary();
+            updateCartCount();
+        }
+
+        function changeQuantity(index, amount) {
+            if (!cart[index]) return;
+
+            cart[index].quantity += amount;
+
+            if (cart[index].quantity <= 0) {
+                cart.splice(index, 1);
+            }
+
+            saveCart();
+            renderCart();
+        }
+
+        function removeItem(index) {
+            cart.splice(index, 1);
+
+            saveCart();
+            renderCart();
+        }
+
+        function updateSummary() {
+            const subtotal = cart.reduce((sum, item) => {
+                return sum + Number(item.price) * item.quantity;
+            }, 0);
+
+            const deliveryFee = subtotal > 0 ? 350 : 0;
+            const total = subtotal + deliveryFee;
+
+            document.getElementById("subtotal").textContent =
+                formatPrice(subtotal);
+
+            document.getElementById("delivery-fee").textContent =
+                formatPrice(deliveryFee);
+
+            document.getElementById("total").textContent =
+                formatPrice(total);
+
+            document.getElementById("checkout-btn").disabled =
+                cart.length === 0;
+        }
+
+        document.getElementById("checkout-btn").addEventListener("click", () => {
+            if (cart.length === 0) return;
+
+            document.getElementById("checkout-section").style.display = "block";
+
+            document.getElementById("checkout-section").scrollIntoView({
+                behavior: "smooth"
+            });
+        });
+
+        document.getElementById("checkout-form").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            if (cart.length === 0) {
+                alert("Your cart is empty. Please add some chocolates first.");
+                return;
+            }
+
+            const customerName =
+                document.getElementById("customer-name").value.trim();
+
+            const customerEmail =
+                document.getElementById("customer-email").value.trim();
+
+            const customerPhone =
+                document.getElementById("customer-phone").value.trim();
+
+            const customerAddress =
+                document.getElementById("customer-address").value.trim();
+
+            const paymentMethod =
+                document.getElementById("payment-method").value;
+
+            if (
+                !customerName ||
+                !customerEmail ||
+                !customerPhone ||
+                !customerAddress ||
+                !paymentMethod
+            ) {
+                alert("Please complete all required fields.");
+                return;
+            }
+
+            const subtotal = cart.reduce((sum, item) => {
+                return sum + Number(item.price) * item.quantity;
+            }, 0);
+
+            const deliveryFee = 350;
+
+            const order = {
+                orderNumber: "NP" + Date.now(),
+                customerName: customerName,
+                customerEmail: customerEmail,
+                customerPhone: customerPhone,
+                customerAddress: customerAddress,
+                paymentMethod: paymentMethod,
+                items: cart,
+                subtotal: subtotal,
+                deliveryFee: deliveryFee,
+                total: subtotal + deliveryFee,
+                orderDate: new Date().toISOString()
+            };
+
+            // Save the demo order in this browser.
+            const orders = JSON.parse(
+                localStorage.getItem("npChocolateOrders")
+            ) || [];
+
+            orders.push(order);
+
+            localStorage.setItem(
+                "npChocolateOrders",
+                JSON.stringify(orders)
+            );
+
+            document.getElementById("order-message").textContent =
+                "Thank you, " + customerName +
+                "! Your demo order " + order.orderNumber +
+                " has been saved in this browser.";
+
+            cart = [];
+            saveCart();
+            renderCart();
+
+            this.reset();
+
+            document.getElementById("checkout-section").style.display = "none";
+
+            document.getElementById("order-message").scrollIntoView({
+                behavior: "smooth"
+            });
+        });
+
+        document.getElementById("checkout-section").style.display = "none";
+
+        renderCart();
+    </script>
+
+</body>
+</html>
+

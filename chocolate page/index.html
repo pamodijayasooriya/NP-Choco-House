@@ -1,0 +1,660 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Chocolates | NP Chocoo House</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chocolates.css">
+</head>
+
+<body>
+<!-- ================= HEADER ================= -->
+
+<header class="site-header">
+
+    <a href="#home" class="brand">
+        <div class="logo">
+            <img src="images/logo.jpeg"  class="logo-image">
+        </div>
+        <span>
+            <strong>NP CHOCO HOUSE</strong>
+            <small>Made for Chocolate Lovers</small>
+        </span>
+    </a>
+<!-- ================= NAVIGATION ================= -->
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#about">Our chocolate</a>
+
+    <div class="dropdown">
+        <a href="#chocolates" class="dropdown-btn">
+            Categories ▾
+        </a>
+
+        <div class="dropdown-content">
+            <a href="#srilanka">Custom & Popular Chocolates</a>
+            <a href="#japan">Japan Chocolates</a>
+            <a href="#switzerland">Swiss Chocolates</a>
+            <a href="#thailand">Thai Chocolates</a>
+        </div>
+    </div>
+
+    <a href="#contact">Contact</a>
+
+    <a href="cart page/index.html" class="cart-link">
+        🛒 Cart (<span id="cart-count">0</span>)
+    </a>
+</nav>
+
+</header>
+
+
+    <!-- PAGE BANNER -->
+    <section class="chocolate-banner">
+        <div class="banner-content">
+            <h2>Our Chocolate Collection</h2>
+
+            <p>
+                Discover your favourite chocolates from Custom,
+                Japan, Switzerland, Thailand and beyond.
+            </p>
+
+            <a href="#all-chocolates" class="explore-btn">
+                Explore Chocolates
+            </a>
+        </div>
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="chocolates-page" id="all-chocolates">
+
+        <div class="page-heading">
+            <h2>Find Your Favourite Chocolate</h2>
+            <p>Something sweet for every chocolate lover.</p>
+        </div>
+
+
+        <!-- CATEGORY FILTER BUTTONS -->
+        <div class="category-filters">
+            <button class="filter-btn active" data-filter="all">
+                All Chocolates
+            </button>
+
+            <button class="filter-btn" data-filter="popular">
+                Custom & Popular
+            </button>
+
+            <button class="filter-btn" data-filter="japan">
+                Japan
+            </button>
+
+            <button class="filter-btn" data-filter="swiss">
+                Swiss
+            </button>
+
+            <button class="filter-btn" data-filter="thai">
+                Thai
+            </button>
+        </div>
+
+
+        <!-- SRI LANKAN AND POPULAR CHOCOLATES -->
+        <section class="chocolate-category" data-category="popular">
+
+            <div class="category-title">
+                <h2> Custom & Popular Chocolates</h2>
+                <p>Enjoy delicious chocolates for every occasion.</p>
+            </div>
+
+            <div class="chocolate-grid">
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/Ferrero Rocher Dark Chocolate.jpg"
+                        alt="Ferrero Rocher Dark Chocolate">
+
+                    <div class="product-info">
+                        <h3>Ferrero Rocher Dark Chocolate</h3>
+                        <p>A delightful chocolate treat for special moments and chocolate lovers.26 Pcs</p>
+                        <span class="price">Rs. 8,750</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Milk Chocolate Bar', 850)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/Galaxy_Fusions_Dark_Chocolate_Bar_With_7-Galaxy-960a5-549438.webp"
+                        alt="Galaxy Fusions Dark Chocolate">
+
+                    <div class="product-info">
+                        <h3>Galaxy Fusions Dark Chocolate</h3>
+                        <p>Enjoy a delicious chocolate bar with a rich chocolate taste.</p>
+                        <span class="price">Rs. 1,675</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Dark Chocolate', 1200)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/twix-e1612121776195.webp"
+                        alt="Twix Chocolate Bar">
+
+                    <div class="product-info">
+                        <h3>Twix Chocolate Bar</h3>
+                        <p>A sweet chocolate treat for a quick snack or a little reward.</p>
+                        <span class="price">Rs. 375</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Chocolate Truffles', 1500)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/kitkat.avif"
+                        alt="KitKat Chocolate Bar">
+
+                    <div class="product-info">
+                        <h3>KitKat Chocolate Bar</h3>
+                        <p>Enjoy a crunchy chocolate snack whenever you need a sweet break.</p>
+                        <span class="price">Rs. 2,350</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Assorted Chocolate Box', 2500)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/snickers.webp"
+                        alt="Snickers Chocolate">
+
+                    <div class="product-info">
+                        <h3>Snickers Chocolate</h3>
+                        <p>A satisfying chocolate treat for your everyday cravings.</p>
+                        <span class="price">Rs. 350</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Assorted Chocolate Box', 2500)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/mars.webp"
+                        alt="Mars Chocolate">
+
+                    <div class="product-info">
+                        <h3>Mars Chocolate</h3>
+                        <p>Enjoy a delicious chocolate treat for any time of the day.</p>
+                        <span class="price">Rs. 3,450</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Assorted Chocolate Box', 2500)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/cmbhvt8jo000404leg00e1842.webp"
+                        alt="Revello chocolates">
+
+                    <div class="product-info">
+                        <h3>Revello Chocolates</h3>
+                        <p>Revello chocolates offer a delightful chocolate experience with a rich taste and smooth texture, perfect for satisfying sweet cravings.
+</p>
+                        <span class="price">Rs. 2,350</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Assorted Chocolate Box', 2500)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/Kinder-chocolates-raked.webp"
+                        alt="Kinder Chocolates">
+
+                    <div class="product-info">
+                        <h3>Kinder Chocolates</h3>
+                        <p>Kinder chocolates are creamy, milky treats loved by children and adults.</p>
+                        <p>Kinder Chocolate, Kinder Bueno, Kinder Joy/Egg, Kinder Cards, Kinder Schoko-Bons Crispy</p>
+                        
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Milk Chocolate Bar', 850)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- JAPANESE CHOCOLATES -->
+        <section class="chocolate-category" data-category="japan">
+
+            <div class="category-title">
+                <h2>Japan Chocolates</h2>
+                <p>Discover unique flavours inspired by Japanese treats.</p>
+            </div>
+
+            <div class="chocolate-grid">
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/ROYCE_better.jpeg"
+                        alt="Nama Chocolate">
+
+                    <div class="product-info">
+                        <h3>Nama Chocolate</h3>
+                        <p>A soft, smooth chocolate treat inspired by Japanese chocolate traditions.</p>
+                        <span class="price">Rs. 2,690</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Chocolate Biscuit Sticks', 750)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/Chocolate-Monggo-Matcha-White-.webp"
+                        alt="Matcha-inspired chocolate treats">
+
+                    <div class="product-info">
+                        <h3>Matcha Chocolate Treats</h3>
+                        <p>Chocolate treats inspired by Japanese matcha flavours.(26 Blocks / 120g)</p>
+                        <span class="price">Rs. 2,750</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Matcha Chocolate Treats', 1350)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/ghana.webp"
+                        alt="Lotte Ghana Chocolate">
+
+                    <div class="product-info">
+                        <h3>Lotte Ghana Chocolate</h3>
+                        <p>Lotte Ghana Chocolate is a rich and smooth chocolate known for its delicious cocoa flavour.(45g)</p>
+                        <span class="price">Rs. 2,750</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Japanese Milk Chocolate', 1100)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/meiji.webp"
+                        alt="Meiji Milk Chocolate">
+
+                    <div class="product-info">
+                        <h3>Meiji Milk Chocolate</h3>
+                        <p>A classic milk chocolate option for everyday chocolate lovers.</p>
+                        <span class="price">Rs. 1,800.00</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Japanese Chocolate Bonbons', 1800)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- SWISS CHOCOLATES -->
+        <section class="chocolate-category" data-category="swiss">
+
+            <div class="category-title">
+                <h2>Swiss Chocolates</h2>
+                <p>Enjoy smooth and luxurious chocolate selections.</p>
+            </div>
+
+            <div class="chocolate-grid">
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/lindt.jpg"
+                        alt="Lindt Excellence Dark Chocolate">
+
+                    <div class="product-info">
+                        <h3>Lindt Excellence Dark Chocolate</h3>
+                        <p>Rich dark chocolate for people who enjoy an intense chocolate taste.</p>
+                        <span class="price">Rs. 1,760</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Swiss Milk Chocolate', 1600)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/34c3e0a0-a360-451e-9cb0-aa5f1ff13c8a-original.webp"
+                        alt="Toblerone Milk Chocolate">
+
+                    <div class="product-info">
+                        <h3>Toblerone Milk Chocolate</h3>
+                        <p>A well-known Swiss chocolate choice for everyday enjoyment and gifting.</p>
+                        <span class="price">Rs. 4,490</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Swiss Dark Chocolate', 1850)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/milka-2.jpg"
+                        alt="Milka Alpine Milk Chocolate">
+
+                    <div class="product-info">
+                        <h3>Milka Alpine Milk Chocolate Bar</h3>
+                        <p>A creamy milk chocolate option for a sweet and enjoyable treat.</p>
+                        <span class="price">Rs. 2,240</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Swiss Chocolate Selection', 2800)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/swiss.avif"
+                        alt="Swiss chocolate truffles">
+
+                    <div class="product-info">
+                        <h3>Swiss Chocolate Truffles</h3>
+                        <p>Delicate chocolate bites suitable for gifting.</p>
+                        <span class="price">Rs. 2,200.00</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Swiss Chocolate Truffles', 2200)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- THAI CHOCOLATES -->
+        <section class="chocolate-category" data-category="thai">
+
+            <div class="category-title">
+                <h2>Thai Chocolates</h2>
+                <p>Discover sweet treats inspired by Thai flavours.</p>
+            </div>
+
+            <div class="chocolate-grid">
+
+                <article class="chocolate-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1571506165871-ee72a35bc9d4?auto=format&fit=crop&w=600&q=80"
+                        alt="Chocolate biscuit treats">
+
+                    <div class="product-info">
+                        <h3>Thai Chocolate Biscuit Treats</h3>
+                        <p>Crunchy chocolate treats for a sweet snack.</p>
+                        <span class="price">Rs. 900.00</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Thai Chocolate Biscuit Treats', 900)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/tea.jpeg"
+                        alt="Thai Tea Chocolate">
+
+                    <div class="product-info">
+                        <h3>Thai Tea Chocolate</h3>
+                        <p>Explore a unique chocolate treat inspired by Thai tea flavours.</p>
+                        <span class="price">Rs. 2,270</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Thai Chocolate Gift Box', 2100)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/tiramisu.jpg"
+                        alt="Beryl's Tiramisu Almond Chocolate">
+
+                    <div class="product-info">
+                        <h3>Beryl's Tiramisu Almond Chocolate</h3>
+                        <p>A chocolate treat with a delightful tiramisu-inspired flavour.</p>
+                        <span class="price">Rs.  1,990</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Thai Cocoa Chocolate', 1250)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="chocolate-card">
+                    <img
+                        src="images/images.jpg"
+                        alt="Durian Chocolate">
+
+                    <div class="product-info">
+                        <h3>Durian Chocolate</h3>
+                        <p>Try a distinctive chocolate treat inspired by the flavour of durian.</p>
+                        <span class="price">Rs. 1,400.00</span>
+
+                        <button class="add-cart-btn"
+                            onclick="addToCart('Thai Chocolate Bites', 1400)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+
+            <h2>NP Chocoo House</h2>
+
+            <p>
+                Discover delicious chocolates from around the world.
+                Make every moment sweeter with our special chocolates
+                and personalised gift boxes. Find your favourite treats
+                and share happiness with every bite.
+            </p>
+
+        </div>
+
+
+        <div class="footer-contact">
+
+            <h3>We Would Love to Hear From You</h3>
+
+            <h2>Let's Make Life Sweeter.</h2>
+
+            <p>
+                Have questions about our chocolates or gift boxes?
+                Contact NP Chocoo House.
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                npchocolate@gmail.com
+            </p>
+
+            <p>
+                <strong>Phone:</strong>
+                +94 77 254 2140
+            </p>
+
+            <p>
+                <strong>Location:</strong>
+                Henegama,Sri Lanka.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            &copy; <span id="current-year"></span>
+            NP Chocoo House. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // ADD CHOCOLATES TO CART
+
+        function addToCart(name, price) {
+            let cart = JSON.parse(
+                localStorage.getItem("npChocolateCart")
+            ) || [];
+
+            const existingItem = cart.find(item => item.name === name);
+
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({
+                    name: name,
+                    price: Number(price),
+                    quantity: 1
+                });
+            }
+
+            localStorage.setItem(
+                "npChocolateCart",
+                JSON.stringify(cart)
+            );
+
+            updateCartCount();
+
+            alert(name + " added to your cart!");
+        }
+
+
+        // UPDATE CART COUNT
+
+        function updateCartCount() {
+            const cart = JSON.parse(
+                localStorage.getItem("npChocolateCart")
+            ) || [];
+
+            const count = cart.reduce((total, item) => {
+                return total + Number(item.quantity || 0);
+            }, 0);
+
+            document.getElementById("cart-count").textContent = count;
+        }
+
+
+        // FILTER CATEGORIES
+
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const categories = document.querySelectorAll(".chocolate-category");
+
+        filterButtons.forEach(button => {
+            button.addEventListener("click", function() {
+                const selectedCategory = this.dataset.filter;
+
+                filterButtons.forEach(btn => {
+                    btn.classList.remove("active");
+                });
+
+                this.classList.add("active");
+
+                categories.forEach(category => {
+                    if (
+                        selectedCategory === "all" ||
+                        category.dataset.category === selectedCategory
+                    ) {
+                        category.style.display = "block";
+                    } else {
+                        category.style.display = "none";
+                    }
+                });
+            });
+        });
+
+
+        // INITIAL CART COUNT
+
+        updateCartCount();
+    </script>
+
+</body>
+</html>
+

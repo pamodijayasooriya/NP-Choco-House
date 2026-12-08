@@ -1,0 +1,942 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NP Chocoo House | Chocolate Store</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+
+<header class="site-header">
+
+    <a href="#home" class="brand">
+        
+        <div class="logo">
+            <img src="images/logo.jpeg"  class="logo-image">
+        </div>
+
+        <span>
+            <strong>NP CHOCO HOUSE</strong>
+            <small>Made for Chocolate Lovers</small>
+        </span>
+    </a>
+
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#sweet-tools">Taste Quiz</a>
+    <a href="#budget-planner">Gift Budget</a>
+    <a href="chocolate page/index.html">Our chocolate</a>
+
+    <div class="dropdown">
+        <a href="#chocolates" class="dropdown-btn">
+            Our Collections ▾
+        </a>
+
+        <div class="dropdown-content">
+            <a href="gifbox/index.html">Gift box</a>
+            <a href="bouquet/bouquet.html">Bouquets</a>
+        </div>
+    </div>
+
+    <a href="#contact">Contact</a>
+
+    <a href="cart page/index.html" class="cart-link">
+        🛒 Cart (<span id="cart-count">0</span>)
+    </a>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+    <div class="hero-slideshow" aria-hidden="true">
+
+        <div class="hero-slide slide-one active"></div>
+
+        <div class="hero-slide slide-two"></div>
+
+        <div class="hero-slide slide-three"></div>
+
+        <div class="hero-slide slide-four"></div>
+
+    </div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <p class="eyebrow">WELCOME TO NP CHOCOO HOUSE</p>
+
+        <h1>
+            Make Every Moment
+            <span>Sweeter.</span>
+        </h1>
+
+        <p>
+            Discover delicious chocolates from around the world.
+            From rich Swiss chocolate to unique treats,
+            find your favourite chocolate at NP Chocoo House.
+        </p>
+
+        <a href="#chocolates" class="button">
+            Explore Chocolates
+        </a>
+
+        <div class="slide-indicators" aria-label="Slideshow navigation">
+
+            <button class="slide-dot active"
+                    type="button"
+                    aria-label="Show slide 1"
+                    aria-pressed="true"></button>
+
+            <button class="slide-dot"
+                    type="button"
+                    aria-label="Show slide 2"
+                    aria-pressed="false"></button>
+
+            <button class="slide-dot"
+                    type="button"
+                    aria-label="Show slide 3"
+                    aria-pressed="false"></button>
+
+            <button class="slide-dot"
+                    type="button"
+                    aria-label="Show slide 4"
+                    aria-pressed="false"></button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section about-section" id="about">
+
+    <div class="about-image"></div>
+
+    <div class="about-copy">
+
+        <p class="eyebrow">MADE FOR CHOCOLATE LOVERS</p>
+
+        <h2>A World of Chocolate Awaits You</h2>
+
+        <p>
+            NP Chocoo House is a chocolate shop offering delicious
+            treats for everyday enjoyment, celebrations and gifting.
+        </p>
+
+        <p>
+            Whether you love smooth milk chocolate, rich dark chocolate,
+            creamy white chocolate or colourful chocolate treats,
+            there is something sweet waiting for you.
+        </p>
+
+        <p>
+            Explore chocolate varieties inspired by Custom, Japan,
+            Thailand and Switzerland. Choose your favourite chocolates
+            and make every moment special.
+        </p>
+
+        <a href="#chocolates" class="text-link">
+            Discover Our Chocolates →
+        </a>
+
+    </div>
+
+</section>
+
+<section class="section shop-section" id="chocolates">
+
+    <div class="section-heading">
+
+        <p class="eyebrow">EXPLORE OUR COLLECTION</p>
+
+        <h2>Our Chocolates</h2>
+
+        <p>
+            Find your favourite chocolates.
+        </p>
+
+        <p>Enjoy popular chocolate favourites for every occasion.</p>
+
+    </div>
+
+    <div class="product-grid">
+
+        <article class="product-card">
+            <img
+                src="images/photo-1549007994-cb92caebd54b.avif"
+                alt="Chocolate selection">
+        </article>
+
+
+        <article class="product-card">
+            <img
+                src="images/therd.jpeg"
+                alt="Galaxy chocolate">
+        </article>
+
+
+        <article class="product-card">
+            <img
+                src="images/gdferef.avif"
+                alt="Chocolate bar">
+        </article>
+
+
+        <article class="product-card">
+            <img
+                src="images/1722592112228_javachoco.webp"
+                alt="Chocolate collection">
+        </article>
+
+
+        <article class="product-card">
+            <img
+                src="images/yjhbh.avif"
+                alt="Chocolate pieces">
+        </article>
+
+
+        <article class="product-card">
+            <img
+                src="images/012.jpg"
+                alt="Mars chocolate">
+        </article>
+    </div>
+</section>
+
+<section class="section sweet-tools-section" id="sweet-tools">
+    <div class="section-heading">
+        <p class="eyebrow">A LITTLE SOMETHING EXTRA</p>
+        <h2>Discover Your Sweet Experience</h2>
+        <p>Find chocolates that suit your taste or plan a thoughtful gift within your budget.</p>
+    </div>
+
+    <div class="sweet-tools-grid">
+        <article class="sweet-tool-card">
+            <div class="tool-icon" aria-hidden="true"></div>
+            <p class="eyebrow"></p>
+            <h3>Chocolate Taste Personality Quiz</h3>
+            <p>Answer a few fun questions and discover the chocolate style that suits you best.</p>
+            <form id="taste-quiz" class="tool-form">
+                <fieldset>
+                    <legend>1. Which flavour do you prefer?</legend>
+                    <label><input type="radio" name="flavour" value="sweet" required> Sweet and creamy</label>
+                    <label><input type="radio" name="flavour" value="dark"> Rich and bitter</label>
+                    <label><input type="radio" name="flavour" value="adventure"> Fruity and colourful</label>
+                    <label><input type="radio" name="flavour" value="explorer"> Nutty and crunchy</label>
+                </fieldset>
+                <fieldset>
+                    <legend>2. What would you choose for a relaxing evening?</legend>
+                    <label><input type="radio" name="evening" value="sweet" required> Milk chocolate</label>
+                    <label><input type="radio" name="evening" value="dark"> Dark chocolate</label>
+                    <label><input type="radio" name="evening" value="adventure"> White or flavoured chocolate</label>
+                    <label><input type="radio" name="evening" value="explorer"> An assorted chocolate box</label>
+                </fieldset>
+                <button type="submit" class="button">Discover My Chocolate Type</button>
+            </form>
+             <div id="taste-result" class="tool-result" aria-live="polite"></div>
+            <p id="saved-taste-note" class="tool-small-note"></p>
+        </article>
+
+        <article class="sweet-tool-card" id="budget-planner">
+            <div class="tool-icon" aria-hidden="true"></div>
+            <p class="eyebrow"></p>
+            <h3>Chocolate Gift Budget Planner</h3>
+            <p>Create a gift combination and keep track of the money you have left.</p>
+            <div class="tool-form">
+                <label for="gift-budget">Your budget (Rs.)</label>
+                <input type="number" id="gift-budget" min="0" step="100" value="3000" inputmode="numeric">
+                <label for="planner-chocolate">Choose chocolates</label>
+                <select id="planner-chocolate">
+                    <option value="1500">Imported chocolate selection — Rs. 1,500</option>
+                    <option value="850">Milk Chocolate Bar — Rs. 850</option>
+                    <option value="1200">Dark Chocolate — Rs. 1,200</option>
+                    <option value="2500">Assorted Chocolate Box — Rs. 2,500</option>
+                    <option value="2100">Imported Gift Box — Rs. 2,100</option>
+                </select>
+                <label class="planner-check"><input type="checkbox" id="planner-box" checked> Gift box (Rs. 500)</label>
+                <label class="planner-check"><input type="checkbox" id="planner-ribbon" checked> Ribbon and decorations (Rs. 300)</label>
+                <label class="planner-check"><input type="checkbox" id="planner-card" checked> Greeting card (Rs. 200)</label>
+                <div class="budget-summary" aria-live="polite">
+                    <div><span>Gift total</span><strong id="planner-total">Rs. 2,500</strong></div>
+                    <div><span>Remaining budget</span><strong id="planner-remaining">Rs. 500</strong></div>
+                    <div class="budget-track"><span id="budget-progress"></span></div>
+                    <p id="budget-message">Your gift is within budget.</p>
+                </div>
+                <button type="button" id="add-gift-to-cart" class="button">Add Gift Plan to Cart</button>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="section gift-section" id="gift-box">
+
+    <div class="gift-copy">
+
+        <p class="eyebrow">YOUR CHOCOLATE, YOUR WAY</p>
+
+        <h2>Place Your Chocolate Order</h2>
+
+        <p class="justify-text">
+            Ready to enjoy your favourite chocolates?
+            Complete the order form with your contact and delivery
+            details. Your selected chocolates and total price will
+            be added automatically from your shopping cart.
+        </p>
+
+        <ul>
+            <li>Choose your favourite chocolates.</li>
+            <li>Adjust the quantities in your cart.</li>
+            <li>Review your total order amount.</li>
+            <li>Enter your delivery information.</li>
+            <li>Submit your order request.</li>
+        </ul>
+
+    </div>
+
+
+    <form class="request-form" id="order-form">
+
+        <h3>Customer Order Form</h3>
+
+        <label for="customer_name">Full Name</label>
+
+        <input type="text"
+               id="customer_name"
+               name="customer_name"
+               maxlength="100"
+               autocomplete="name"
+               required>
+
+
+        <label for="email">Email Address</label>
+
+        <input type="email"
+               id="email"
+               name="email"
+               maxlength="150"
+               autocomplete="email"
+               required>
+
+
+        <label for="phone">Phone Number</label>
+
+        <input type="tel"
+               id="phone"
+               name="phone"
+               maxlength="20"
+               autocomplete="tel"
+               required>
+
+
+        <label for="address">Delivery Address</label>
+
+        <textarea id="address"
+                  name="address"
+                  rows="3"
+                  maxlength="500"
+                  autocomplete="street-address"
+                  placeholder="Enter your delivery address"
+                  required></textarea>
+
+
+        <label for="selected_chocolates">Selected Chocolates</label>
+
+        <textarea id="selected_chocolates"
+                  name="selected_chocolates"
+                  rows="5"
+                  readonly
+                  required
+                  placeholder="Your selected chocolates will appear here."></textarea>
+
+
+        <label for="total_quantity">Total Quantity</label>
+
+        <input type="number"
+               id="total_quantity"
+               name="total_quantity"
+               min="1"
+               value="0"
+               readonly
+               required>
+
+
+        <label for="total_amount">Total Amount (LKR)</label>
+
+        <input type="number"
+               id="total_amount"
+               name="total_amount"
+               min="1"
+               value="0"
+               readonly
+               required>
+
+
+        <label for="message">Additional Details</label>
+
+        <textarea id="message"
+                  name="message"
+                  rows="3"
+                  maxlength="1000"
+                  placeholder="Any special instructions for your order?"></textarea>
+
+
+        <button type="submit" class="button">
+            Submit Order
+        </button>
+
+        <p class="form-note">
+            Please check your selected chocolates and delivery
+            details before submitting your order.
+        </p>
+
+    </form>
+
+</section>
+
+<section class="contact-section" id="contact">
+
+    <div class="contact-copy">
+
+        <p class="eyebrow">GET IN TOUCH</p>
+
+        <h2>Have a Sweet Question?</h2>
+
+        <p>
+            We would love to hear from you.
+            Contact NP Chocoo House for questions about our
+            chocolate collection and gift boxes.
+        </p>
+
+    </div>
+
+    <div class="social-icons"> 
+        <h1>Follow Us</h1><br><a href="https://www.facebook.com/" target="_blank" class="social-icon facebook" aria-label="Facebook"> <i class="fa-brands fa-facebook-f"></i> </a> <a href="https://www.instagram.com/" target="_blank" class="social-icon instagram" aria-label="Instagram"> <i class="fa-brands fa-instagram"></i> </a> <a href="https://www.tiktok.com/" target="_blank" class="social-icon tiktok" aria-label="TikTok"> <i class="fa-brands fa-tiktok"></i> </a> <a href="https://www.whatsapp.com/" target="_blank" class="social-icon whatsapp" aria-label="WhatsApp"> <i class="fa-brands fa-whatsapp"></i> </a> 
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+
+            <h2>NP Chocoo House </h2>
+
+            <p class="justify-text">
+                Discover delicious chocolates from around the world.
+                Make every moment sweeter with our special chocolates
+                and personalised gift boxes. Find your favourite treats
+                and share happiness with every bite.
+            </p>
+
+        </div>
+
+
+        <div class="footer-contact">
+
+            <h3>We Would Love to Hear From You</h3>
+
+            <h2>Let's Make Life Sweeter.</h2>
+
+            <p>
+                Have questions about our chocolates or gift boxes?
+                Contact NP Chocoo House.
+            </p>
+
+            <p>
+                <strong>Gmail:</strong>
+                npchocolate@gmail.com
+            </p>
+
+            <p>
+                <strong>Phone:</strong>
+                +94 77 254 2140
+            </p>
+
+            <p>
+                <strong>Location:</strong>
+                Henegama,Sri Lanka.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            &copy; <span id="current-year"></span>
+            NP Chocoo House. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+
+    const slides = document.querySelectorAll(".hero-slide");
+    const dots = document.querySelectorAll(".slide-dot");
+
+    let currentSlide = 0;
+    let slideshowTimer;
+
+    function showSlide(index) {
+
+        slides.forEach(function (slide) {
+            slide.classList.remove("active");
+        });
+
+        dots.forEach(function (dot) {
+            dot.classList.remove("active");
+            dot.setAttribute("aria-pressed", "false");
+        });
+
+        currentSlide = (index + slides.length) % slides.length;
+
+        slides[currentSlide].classList.add("active");
+        dots[currentSlide].classList.add("active");
+
+        dots[currentSlide].setAttribute("aria-pressed", "true");
+    }
+
+    function startSlideshow() {
+
+        clearInterval(slideshowTimer);
+
+        slideshowTimer = setInterval(function () {
+            showSlide(currentSlide + 1);
+        }, 5000);
+
+    }
+
+    dots.forEach(function (dot, index) {
+
+        dot.addEventListener("click", function () {
+            showSlide(index);
+            startSlideshow();
+        });
+
+    });
+
+    showSlide(0);
+    startSlideshow();
+
+    const cartItemsContainer = document.getElementById("cart-items");
+    const cartCount = document.getElementById("cart-count");
+    const cartTotal = document.getElementById("cart-total");
+    const proceedButton = document.getElementById("proceed-order");
+
+    const selectedChocolates =
+        document.getElementById("selected_chocolates");
+
+    const totalQuantityInput =
+        document.getElementById("total_quantity");
+
+    const totalAmountInput =
+        document.getElementById("total_amount");
+
+    const orderForm = document.getElementById("order-form");
+
+    let cart = {};
+
+
+function loadCart() {
+    let savedCart = [];
+
+    try {
+        savedCart = JSON.parse(
+            localStorage.getItem("npChocolateCart")
+        ) || [];
+    } catch (error) {
+        savedCart = [];
+    }
+
+    cart = {};
+
+    savedCart.forEach(function (item, index) {
+        const id = item.id || item.name || `product-${index}`;
+
+        cart[id] = {
+            id: id,
+            name: item.name,
+            price: Number(item.price),
+            quantity: Number(item.quantity) || 1
+        };
+    });
+}
+
+function updateCartCount() {
+    const cartCount = document.getElementById("cart-count");
+
+    if (!cartCount) return;
+
+    const totalQuantity = Object.values(cart).reduce(
+        (total, item) => total + Number(item.quantity || 0),
+        0
+    );
+
+    cartCount.textContent = totalQuantity;
+}
+
+function saveCart() {
+    const cartArray = Object.values(cart);
+
+    localStorage.setItem(
+        "npChocolateCart",
+        JSON.stringify(cartArray)
+    );
+
+    updateCartCount();
+}
+
+loadCart();
+updateCartCount();
+
+
+    function formatPrice(amount) {
+        return Number(amount).toLocaleString("en-LK");
+    }
+
+
+    document.querySelectorAll(".add-to-cart").forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+            const id = this.dataset.id;
+            const name = this.dataset.name;
+            const price = Number(this.dataset.price);
+
+            if (!id || !name || !Number.isFinite(price) || price <= 0) {
+                alert("Sorry, this product could not be added.");
+                return;
+            }
+
+            if (cart[id]) {
+
+                cart[id].quantity++;
+
+            } else {
+
+                cart[id] = {
+                    id: id,
+                    name: name,
+                    price: price,
+                    quantity: 1
+                };
+
+            }
+
+            renderCart();
+
+            alert(name + " added to your cart!");
+
+        });
+
+    });
+
+
+    function renderCart() {
+
+        cartItemsContainer.innerHTML = "";
+
+        const products = Object.values(cart);
+
+        let total = 0;
+        let quantityTotal = 0;
+
+        if (products.length === 0) {
+
+            cartItemsContainer.innerHTML =
+                '<p class="empty-cart">Your cart is empty. Add your favourite chocolates!</p>';
+
+        } else {
+
+            products.forEach(function (product) {
+
+                const lineTotal = product.price * product.quantity;
+
+                total += lineTotal;
+                quantityTotal += product.quantity;
+
+                const row = document.createElement("div");
+                row.className = "cart-item";
+
+                const details = document.createElement("div");
+                details.className = "cart-item-details";
+
+                const name = document.createElement("h3");
+                name.textContent = product.name;
+
+                const price = document.createElement("p");
+                price.textContent =
+                    "Unit price: Rs. " + formatPrice(product.price);
+
+                const subtotal = document.createElement("p");
+                subtotal.className = "cart-subtotal";
+
+                subtotal.textContent =
+                    "Subtotal: Rs. " + formatPrice(lineTotal);
+
+                details.appendChild(name);
+                details.appendChild(price);
+                details.appendChild(subtotal);
+
+
+                const controls = document.createElement("div");
+                controls.className = "cart-controls";
+
+                const decreaseButton = document.createElement("button");
+
+                decreaseButton.type = "button";
+                decreaseButton.textContent = "−";
+                decreaseButton.className = "quantity-button";
+
+                decreaseButton.setAttribute(
+                    "aria-label",
+                    "Decrease " + product.name + " quantity"
+                );
+
+                decreaseButton.addEventListener("click", function () {
+
+                    product.quantity--;
+
+                    if (product.quantity <= 0) {
+                        delete cart[product.id];
+                    }
+
+                    renderCart();
+
+                });
+
+
+                const quantity = document.createElement("span");
+
+                quantity.className = "quantity-value";
+                quantity.textContent = product.quantity;
+
+
+                const increaseButton = document.createElement("button");
+
+                increaseButton.type = "button";
+                increaseButton.textContent = "+";
+                increaseButton.className = "quantity-button";
+
+                increaseButton.setAttribute(
+                    "aria-label",
+                    "Increase " + product.name + " quantity"
+                );
+
+                increaseButton.addEventListener("click", function () {
+
+                    product.quantity++;
+                    renderCart();
+
+                });
+
+
+                const removeButton = document.createElement("button");
+
+                removeButton.type = "button";
+                removeButton.textContent = "Remove";
+                removeButton.className = "remove-button";
+
+                removeButton.addEventListener("click", function () {
+
+                    delete cart[product.id];
+                    renderCart();
+
+                });
+
+
+                controls.appendChild(decreaseButton);
+                controls.appendChild(quantity);
+                controls.appendChild(increaseButton);
+                controls.appendChild(removeButton);
+
+                row.appendChild(details);
+                row.appendChild(controls);
+
+                cartItemsContainer.appendChild(row);
+
+            });
+
+        }
+
+
+        cartCount.textContent = quantityTotal;
+        cartTotal.textContent = formatPrice(total);
+
+
+        selectedChocolates.value = products.map(function (product) {
+
+            const lineTotal = product.price * product.quantity;
+
+            return product.name
+                + " x " + product.quantity
+                + " = Rs. " + formatPrice(lineTotal);
+
+        }).join("\n");
+
+        totalQuantityInput.value = quantityTotal;
+        totalAmountInput.value = total;
+
+    }
+
+
+    proceedButton.addEventListener("click", function () {
+
+        if (Object.keys(cart).length === 0) {
+
+            alert("Your cart is empty. Please add chocolates first.");
+            return;
+
+        }
+
+        renderCart();
+
+        document.getElementById("gift-box").scrollIntoView({
+            behavior: "smooth"
+        });
+
+    });
+
+
+    orderForm.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        if (Object.keys(cart).length === 0) {
+
+            alert("Please add at least one chocolate to your cart.");
+
+            document.getElementById("cart").scrollIntoView({
+                behavior: "smooth"
+            });
+
+            return;
+
+        }
+
+        renderCart();
+
+        alert(
+            "Your order form is ready! " +
+            "A backend is required to save and process your order."
+        );
+
+    });
+
+    document.getElementById("current-year").textContent =
+        new Date().getFullYear();
+
+});
+
+</script>
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const money = value => 'Rs. ' + Number(value || 0).toLocaleString('en-LK');
+
+    const quiz = document.getElementById('taste-quiz');
+    const resultBox = document.getElementById('taste-result');
+    const savedNote = document.getElementById('saved-taste-note');
+    const savedProfile = localStorage.getItem('npChocolateTasteProfile');
+    if (savedProfile && savedNote) {
+        try {
+            const profile = JSON.parse(savedProfile);
+            savedNote.textContent = 'Your saved taste profile: ' + profile.title + '. Take the quiz again any time to update it.';
+        } catch (e) { localStorage.removeItem('npChocolateTasteProfile'); }
+    }
+    if (quiz) quiz.addEventListener('submit', function (event) {
+        event.preventDefault();
+        const data = new FormData(quiz);
+        const score = {};
+        [data.get('flavour'), data.get('evening')].forEach(key => score[key] = (score[key] || 0) + 1);
+        const type = Object.keys(score).sort((a,b) => score[b] - score[a])[0];
+        const profiles = {
+            sweet: {title:'The Sweet Lover', recommendation:'Milk Chocolate Bar', price:850, description:'Smooth, sweet and creamy chocolate is your match.'},
+            dark: {title:'The Dark Chocolate Fan', recommendation:'Dark Chocolate', price:1200, description:'You enjoy rich, intense chocolate flavours.'},
+            adventure: {title:'The Adventure Seeker', recommendation:'Matcha Chocolate Treats', price:1350, description:'You are ready to try unusual and exciting imported flavours.'},
+            explorer: {title:'The Chocolate Explorer', recommendation:'Assorted Chocolate Box', price:2500, description:'You enjoy discovering a variety of international chocolates.'}
+        };
+        const profile = profiles[type] || profiles.explorer;
+        localStorage.setItem('npChocolateTasteProfile', JSON.stringify({title:profile.title, type:type, savedAt:new Date().toISOString()}));
+        resultBox.innerHTML = '<h4>' + profile.title + '</h4><p>' + profile.description + '</p><p><strong>Recommended:</strong> ' + profile.recommendation + ' — ' + money(profile.price) + '</p><button type="button" class="button quiz-add-button">Add recommendation to cart</button>';
+        resultBox.querySelector('.quiz-add-button').addEventListener('click', function () {
+            addItemToSharedCart(profile.recommendation, profile.price);
+            alert(profile.recommendation + ' was added to your cart.');
+        });
+        savedNote.textContent = 'Your taste profile has been saved in this browser. You can update it by taking the quiz again.';
+    });
+
+    const budgetInput = document.getElementById('gift-budget');
+    const chocolateSelect = document.getElementById('planner-chocolate');
+    const totalLabel = document.getElementById('planner-total');
+    const remainingLabel = document.getElementById('planner-remaining');
+    const progress = document.getElementById('budget-progress');
+    const budgetMessage = document.getElementById('budget-message');
+    function calculateGift() {
+        if (!budgetInput) return null;
+        const budget = Math.max(0, Number(budgetInput.value) || 0);
+        const parts = [{name: chocolateSelect.options[chocolateSelect.selectedIndex].text.split(' — ')[0], price:Number(chocolateSelect.value)}];
+        if (document.getElementById('planner-box').checked) parts.push({name:'Gift box',price:500});
+        if (document.getElementById('planner-ribbon').checked) parts.push({name:'Ribbon and decorations',price:300});
+        if (document.getElementById('planner-card').checked) parts.push({name:'Greeting card',price:200});
+        const total = parts.reduce((sum, part) => sum + part.price, 0);
+        const remaining = budget - total;
+        totalLabel.textContent = money(total);
+        remainingLabel.textContent = remaining >= 0 ? money(remaining) : 'Over by ' + money(Math.abs(remaining));
+        progress.style.width = (budget > 0 ? Math.min(100, total / budget * 100) : (total > 0 ? 100 : 0)) + '%';
+        budgetMessage.textContent = remaining >= 0 ? 'Your gift is within budget.' : 'This combination is over your budget. Change your selections to reduce the total.';
+        budgetMessage.classList.toggle('over-budget', remaining < 0);
+        return {budget, parts, total, remaining};
+    }
+    [budgetInput, chocolateSelect, document.getElementById('planner-box'), document.getElementById('planner-ribbon'), document.getElementById('planner-card')].forEach(el => {
+        if (el) { el.addEventListener('input', calculateGift); el.addEventListener('change', calculateGift); }
+    });
+    calculateGift();
+    const addGiftButton = document.getElementById('add-gift-to-cart');
+    if (addGiftButton) addGiftButton.addEventListener('click', function () {
+        const plan = calculateGift();
+        if (!plan || plan.total <= 0) { alert('Please choose a gift first.'); return; }
+        if (plan.remaining < 0) { alert('Your gift is over budget. Please adjust it before adding it to the cart.'); return; }
+        plan.parts.forEach(part => addItemToSharedCart(part.name, part.price));
+        localStorage.setItem('npChocolateGiftPlan', JSON.stringify({budget:plan.budget, items:plan.parts, total:plan.total, createdAt:new Date().toISOString()}));
+        alert('Your gift plan has been added to the cart.');
+        window.location.href = 'cart page/index.html';
+    });
+
+    function addItemToSharedCart(name, price) {
+        let cart = [];
+        try { cart = JSON.parse(localStorage.getItem('npChocolateCart')) || []; } catch (e) { cart = []; }
+        const existing = cart.find(item => item.name === name);
+        if (existing) existing.quantity = Number(existing.quantity || 0) + 1;
+        else cart.push({name:name, price:Number(price), quantity:1});
+        localStorage.setItem('npChocolateCart', JSON.stringify(cart));
+    }
+});
+</script>
+
+</body>
+</html>
+
